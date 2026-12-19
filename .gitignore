@@ -1,0 +1,24 @@
+# Secrets & Environment Variables
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets/
+credentials*.json
+
+# OS & Office Temporary / Lock Files
+~$*.pbix
+~$*.xlsx
+~$*.docx
+~$*.pptx
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Slides, Code Examples, Demo & Reference Files
+*.pdf
+*.txt
+*.png
+*.ppt
+*.pptx
